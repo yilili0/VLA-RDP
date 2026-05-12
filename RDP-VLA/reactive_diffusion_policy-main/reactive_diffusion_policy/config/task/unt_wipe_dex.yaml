@@ -1,0 +1,94 @@
+name: unt_wipe_dex
+
+# =========================
+# 1. 数据结构定义（灵巧手 Wipe 任务）
+# =========================
+# state/action = 左臂(pos3 + quat4 + hand6) + 右臂(pos3 + quat4 + hand6) = 26
+shape_meta: &shape_meta
+  action:
+    shape: [26]
+
+  # -------- Diffusion 输入 --------
+  obs:
+    top_head:
+      shape: [3, 800, 1280]
+      type: rgb
+    hand_left:
+      shape: [3, 480, 848]
+      type: rgb
+    hand_right:
+      shape: [3, 480, 848]
+      type: rgb
+    state:
+      shape: [26]
+      type: low_dim
+
+  # -------- RDP 高频输入（VAE / Fast branch 条件）--------
+  extended_obs:
+    state:
+      shape: [26]
+      type: low_dim
+
+    # 双臂六维力/力矩，共 12 维
+    wrench:
+      shape: [12]
+      type: low_dim
+
+wrench_preprocess: &wrench_preprocess
+  enabled: true
+  keys: [wrench]
+  match_substring: true
+  subtract_initial_bias: false
+  bias_frames: 5
+  moving_average_window: 3
+  ewma_alpha: null
+  ewma_warmup_steps: null
+  outlier_clip_value: null
+  clip_value: null
+  delta_clip_value: null
+
+
+# =========================
+# 2. 数据集配置
+# =========================
+dataset:
+  _target_: reactive_diffusion_policy.dataset.lerobot_dataset_yl.LeRobotDPDataset
+  dataset_dir: /mnt/nas/yili/data/lerobot/unt/Wipe
+
+  shape_meta: *shape_meta
+  wrench_preprocess: *wrench_preprocess
+
+  horizon: ${horizon}
+  n_obs_steps: ${n_obs_steps}
+
+  pad_before: 0
+  pad_after: 0
+
+  val_ratio: 0.0
+
+
+# =========================
+# 3. DataLoader
+# =========================
+dataloader:
+  batch_size: 8
+  num_workers: 4
+  pin_memory: true
+  shuffle: true
+
+
+# =========================
+# 4. 训练相关
+# =========================
+training:
+  device: cuda
+  num_epochs: 200
+  gradient_clip: 1.0
+  use_amp: true
+
+
+# =========================
+# 5. Debug
+# =========================
+debug:
+  print_batch_shape: false

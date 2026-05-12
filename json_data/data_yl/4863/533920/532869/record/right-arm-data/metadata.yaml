@@ -1,0 +1,26 @@
+rosbag2_bagfile_information:
+  version: 5
+  storage_identifier: mcap
+  duration:
+    nanoseconds: 12353716289
+  starting_time:
+    nanoseconds_since_epoch: 20899455013232
+  message_count: 2546
+  topics_with_message_count:
+    - topic_metadata:
+        name: /hal/right_arm_data
+        type: genie_msgs/msg/ArmState
+        serialization_format: cdr
+        offered_qos_profiles: ""
+      message_count: 2546
+  compression_format: ""
+  compression_mode: ""
+  relative_file_paths:
+    - right-arm-data_0.mcap
+  files:
+    - path: right-arm-data_0.mcap
+      starting_time:
+        nanoseconds_since_epoch: 20899455013232
+      duration:
+        nanoseconds: 12353716289
+      message_count: 2546

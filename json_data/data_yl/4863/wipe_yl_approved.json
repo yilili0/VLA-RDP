@@ -1,0 +1,7500 @@
+[
+  {
+    "episode_id": 532010,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 173569297,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532010",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532010",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532010",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 126,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 126,
+          "end_frame": 252,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 252,
+          "end_frame": 328,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 126,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 126,
+            "end_frame": 252,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 252,
+            "end_frame": 328,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532516,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 200508049,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532516",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532516",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532516",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 2,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 139,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 139,
+          "end_frame": 278,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 278,
+          "end_frame": 361,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 139,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 139,
+            "end_frame": 278,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 278,
+            "end_frame": 361,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532539,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 197460650,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532539",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532539",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532539",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 2,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 139,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 139,
+          "end_frame": 277,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 277,
+          "end_frame": 360,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 139,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 139,
+            "end_frame": 277,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 277,
+            "end_frame": 360,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532864,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 190453656,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532864",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532864",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532864",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 128,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 128,
+          "end_frame": 256,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 256,
+          "end_frame": 333,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 128,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 128,
+            "end_frame": 256,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 256,
+            "end_frame": 333,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532866,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 195911165,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532866",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532866",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532866",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 140,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 140,
+          "end_frame": 279,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 279,
+          "end_frame": 363,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 140,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 140,
+            "end_frame": 279,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 279,
+            "end_frame": 363,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532869,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 188508805,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532869",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532869",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532869",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 129,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 129,
+          "end_frame": 257,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 257,
+          "end_frame": 334,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 129,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 129,
+            "end_frame": 257,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 257,
+            "end_frame": 334,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532875,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 192461406,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532875",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532875",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532875",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 140,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 140,
+          "end_frame": 280,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 280,
+          "end_frame": 364,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 140,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 140,
+            "end_frame": 280,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 280,
+            "end_frame": 364,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532880,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 152166445,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532880",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532880",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532880",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 106,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 106,
+          "end_frame": 211,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 211,
+          "end_frame": 274,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 106,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 106,
+            "end_frame": 211,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 211,
+            "end_frame": 274,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532885,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 189521007,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532885",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532885",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532885",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 141,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 141,
+          "end_frame": 281,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 281,
+          "end_frame": 365,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 141,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 141,
+            "end_frame": 281,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 281,
+            "end_frame": 365,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532888,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 193803589,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532888",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532888",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532888",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 141,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 141,
+          "end_frame": 281,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 281,
+          "end_frame": 365,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 141,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 141,
+            "end_frame": 281,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 281,
+            "end_frame": 365,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532895,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 187538406,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532895",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532895",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532895",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 140,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 140,
+          "end_frame": 280,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 280,
+          "end_frame": 364,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 140,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 140,
+            "end_frame": 280,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 280,
+            "end_frame": 364,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532899,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 154507202,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532899",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532899",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532899",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 106,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 106,
+          "end_frame": 212,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 212,
+          "end_frame": 275,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 106,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 106,
+            "end_frame": 212,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 212,
+            "end_frame": 275,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532908,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 192021433,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532908",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532908",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532908",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 141,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 141,
+          "end_frame": 281,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 281,
+          "end_frame": 365,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 141,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 141,
+            "end_frame": 281,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 281,
+            "end_frame": 365,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532910,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 192484257,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532910",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532910",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532910",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 141,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 141,
+          "end_frame": 282,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 282,
+          "end_frame": 366,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 141,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 141,
+            "end_frame": 282,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 282,
+            "end_frame": 366,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532914,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 138235543,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532914",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532914",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532914",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 95,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 95,
+          "end_frame": 189,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 189,
+          "end_frame": 246,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 95,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 95,
+            "end_frame": 189,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 189,
+            "end_frame": 246,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532923,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 130203832,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532923",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532923",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532923",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 94,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 94,
+          "end_frame": 188,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 188,
+          "end_frame": 245,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 94,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 94,
+            "end_frame": 188,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 188,
+            "end_frame": 245,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532927,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 163760751,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532927",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532927",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532927",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 118,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 118,
+          "end_frame": 236,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 236,
+          "end_frame": 306,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 118,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 118,
+            "end_frame": 236,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 236,
+            "end_frame": 306,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532928,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 197181807,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532928",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532928",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532928",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 141,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 141,
+          "end_frame": 281,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 281,
+          "end_frame": 365,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 141,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 141,
+            "end_frame": 281,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 281,
+            "end_frame": 365,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532936,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 177876117,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532936",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532936",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532936",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 129,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 129,
+          "end_frame": 258,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 258,
+          "end_frame": 335,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 129,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 129,
+            "end_frame": 258,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 258,
+            "end_frame": 335,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532943,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 164233138,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532943",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532943",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532943",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 118,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 118,
+          "end_frame": 236,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 236,
+          "end_frame": 306,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 118,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 118,
+            "end_frame": 236,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 236,
+            "end_frame": 306,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 532945,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 164913889,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/532945",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/532945",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/532945",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 118,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 118,
+          "end_frame": 236,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 236,
+          "end_frame": 307,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 118,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 118,
+            "end_frame": 236,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 236,
+            "end_frame": 307,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 533043,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 158188103,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/533043",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/533043",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/533043",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 110,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 110,
+          "end_frame": 220,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 220,
+          "end_frame": 286,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 110,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 110,
+            "end_frame": 220,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 220,
+            "end_frame": 286,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 533055,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 124245107,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/533055",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/533055",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/533055",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 87,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 87,
+          "end_frame": 174,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 174,
+          "end_frame": 226,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 87,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 87,
+            "end_frame": 174,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 174,
+            "end_frame": 226,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 533058,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 142945202,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/533058",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/533058",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/533058",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 99,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 99,
+          "end_frame": 198,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 198,
+          "end_frame": 257,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 99,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 99,
+            "end_frame": 198,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 198,
+            "end_frame": 257,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 533068,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 127111188,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/533068",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/533068",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/533068",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 87,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 87,
+          "end_frame": 174,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 174,
+          "end_frame": 227,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 87,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 87,
+            "end_frame": 174,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 174,
+            "end_frame": 227,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 533074,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 143818408,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/533074",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/533074",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/533074",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 99,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 99,
+          "end_frame": 198,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 198,
+          "end_frame": 257,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 99,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 99,
+            "end_frame": 198,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 198,
+            "end_frame": 257,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 533076,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 157846455,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/533076",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/533076",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/533076",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 111,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 111,
+          "end_frame": 222,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 222,
+          "end_frame": 288,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 111,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 111,
+            "end_frame": 222,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 222,
+            "end_frame": 288,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 533170,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 138131558,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/533170",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/533170",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/533170",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 100,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 100,
+          "end_frame": 200,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 200,
+          "end_frame": 260,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 100,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 100,
+            "end_frame": 200,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 200,
+            "end_frame": 260,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 533298,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 142225502,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/533298",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/533298",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/533298",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 100,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 100,
+          "end_frame": 200,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 200,
+          "end_frame": 260,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 100,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 100,
+            "end_frame": 200,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 200,
+            "end_frame": 260,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 533410,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 147124142,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/533410",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/533410",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/533410",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 100,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 100,
+          "end_frame": 200,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 200,
+          "end_frame": 260,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 100,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 100,
+            "end_frame": 200,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 200,
+            "end_frame": 260,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 533411,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 145002916,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/533411",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/533411",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/533411",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 101,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 101,
+          "end_frame": 201,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 201,
+          "end_frame": 261,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 101,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 101,
+            "end_frame": 201,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 201,
+            "end_frame": 261,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 533414,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 164085050,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/533414",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/533414",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/533414",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 112,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 112,
+          "end_frame": 224,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 224,
+          "end_frame": 291,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 112,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 112,
+            "end_frame": 224,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 224,
+            "end_frame": 291,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 533419,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 133157289,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/533419",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/533419",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/533419",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 90,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 90,
+          "end_frame": 179,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 179,
+          "end_frame": 233,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 90,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 90,
+            "end_frame": 179,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 179,
+            "end_frame": 233,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 533834,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 135444298,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/533834",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/533834",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/533834",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 101,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 101,
+          "end_frame": 201,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 201,
+          "end_frame": 261,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 101,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 101,
+            "end_frame": 201,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 201,
+            "end_frame": 261,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 533837,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 198445115,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/533837",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/533837",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/533837",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 147,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 147,
+          "end_frame": 293,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 293,
+          "end_frame": 381,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 147,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 147,
+            "end_frame": 293,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 293,
+            "end_frame": 381,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 533840,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 151721664,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/533840",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/533840",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/533840",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 112,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 112,
+          "end_frame": 224,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 224,
+          "end_frame": 291,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 112,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 112,
+            "end_frame": 224,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 224,
+            "end_frame": 291,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 533842,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 138906937,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/533842",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/533842",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/533842",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 101,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 101,
+          "end_frame": 202,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 202,
+          "end_frame": 263,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 101,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 101,
+            "end_frame": 202,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 202,
+            "end_frame": 263,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 534013,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 137559664,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/534013",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/534013",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/534013",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 101,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 101,
+          "end_frame": 202,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 202,
+          "end_frame": 262,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 101,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 101,
+            "end_frame": 202,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 202,
+            "end_frame": 262,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 534019,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 192014818,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/534019",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/534019",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/534019",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 136,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 136,
+          "end_frame": 272,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 272,
+          "end_frame": 354,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 136,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 136,
+            "end_frame": 272,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 272,
+            "end_frame": 354,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 534453,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 119573620,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/534453",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/534453",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/534453",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 79,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 79,
+          "end_frame": 158,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 158,
+          "end_frame": 205,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 79,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 79,
+            "end_frame": 158,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 158,
+            "end_frame": 205,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 534668,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 142429799,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/534668",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/534668",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/534668",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 102,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 102,
+          "end_frame": 204,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 204,
+          "end_frame": 265,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 102,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 102,
+            "end_frame": 204,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 204,
+            "end_frame": 265,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 534670,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 128757398,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/534670",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/534670",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/534670",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 91,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 91,
+          "end_frame": 181,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 181,
+          "end_frame": 235,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 91,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 91,
+            "end_frame": 181,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 181,
+            "end_frame": 235,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 534674,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 167877237,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/534674",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/534674",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/534674",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 114,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 114,
+          "end_frame": 227,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 227,
+          "end_frame": 295,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 114,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 114,
+            "end_frame": 227,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 227,
+            "end_frame": 295,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 534678,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 107369788,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/534678",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/534678",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/534678",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 79,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 79,
+          "end_frame": 157,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 157,
+          "end_frame": 204,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 79,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 79,
+            "end_frame": 157,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 157,
+            "end_frame": 204,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 534703,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 147986646,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/534703",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/534703",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/534703",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 102,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 102,
+          "end_frame": 204,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 204,
+          "end_frame": 266,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 102,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 102,
+            "end_frame": 204,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 204,
+            "end_frame": 266,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  },
+  {
+    "episode_id": 534715,
+    "job_id": 533920,
+    "task_id": 4863,
+    "user_id": "3e819d18-5c94-4bbe-b2b7-f29be37451e6",
+    "task_name": "黑板擦_yl",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "size": 168941247,
+    "collection_label": [],
+    "init_scene_text": "从5个物品中Pick指定物品",
+    "instruction": "",
+    "raw_data_path": "unt-raw://genie-data-base-unt-1347244451/GENIE/4863/533920/A2D0021B700186/534715",
+    "aligned_data_path": "unt-frame://genie-data-base-unt-1347244451/framing/GENIE/4863/533920/A2D0021B700186/534715",
+    "visualizing_data_path": "unt-review://genie-data-base-unt-1347244451/review/review/GENIE/4863/533920/A2D0021B700186/534715",
+    "sn_code": "A2D0021B700186",
+    "duration": 0,
+    "usability_score": 1,
+    "overall_score": 5,
+    "label_info": {
+      "error_label": "",
+      "action_config": [
+        {
+          "track": "default",
+          "start_frame": 0,
+          "end_frame": 126,
+          "action_text": "抓取黑板擦",
+          "skill": "右手移动到",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 126,
+          "end_frame": 252,
+          "action_text": "移动黑板擦",
+          "skill": "Grasp（抓取）",
+          "is_mistake": false
+        },
+        {
+          "track": "default",
+          "start_frame": 252,
+          "end_frame": 327,
+          "action_text": "松手",
+          "skill": "右手提",
+          "is_mistake": false
+        }
+      ],
+      "key_frame": {
+        "single": [],
+        "dual": []
+      }
+    },
+    "label_info_list": [
+      {
+        "track": "default",
+        "error_label": "",
+        "action_config": [
+          {
+            "start_frame": 0,
+            "end_frame": 126,
+            "action_text": "抓取黑板擦",
+            "skill": "右手移动到",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 126,
+            "end_frame": 252,
+            "action_text": "移动黑板擦",
+            "skill": "Grasp（抓取）",
+            "is_mistake": false
+          },
+          {
+            "start_frame": 252,
+            "end_frame": 327,
+            "action_text": "松手",
+            "skill": "右手提",
+            "is_mistake": false
+          }
+        ],
+        "key_frame": {
+          "single": [],
+          "dual": []
+        }
+      }
+    ],
+    "job_infos": null,
+    "resource_infos": null,
+    "task_resource_infos": {
+      "task_atomic_ability_single_arm": [
+        {
+          "tag_id": 10632,
+          "label": "右手移动到",
+          "code": "task_atomic_ability_single_arm_右手移动到"
+        },
+        {
+          "tag_id": 5832,
+          "label": "Grasp（抓取）",
+          "code": "task_atomic_ability_single_arm_Grasp（抓取）"
+        },
+        {
+          "tag_id": 10633,
+          "label": "右手提",
+          "code": "task_atomic_ability_single_arm_右手提"
+        }
+      ],
+      "task_collect_mode": [
+        {
+          "tag_id": 5817,
+          "label": "全身",
+          "code": "task_collect_mode_full_body"
+        }
+      ],
+      "task_collect_ontology": [
+        {
+          "tag_id": 5805,
+          "label": "A2D",
+          "code": "task_collect_ontology_A2D"
+        }
+      ],
+      "task_collect_type": [
+        {
+          "tag_id": 5946,
+          "label": "常规",
+          "code": "task_collect_type_normal"
+        }
+      ],
+      "task_end_kind": [
+        {
+          "tag_id": 5811,
+          "label": "zhiyuan_finger_SkillHandS6",
+          "code": "task_end_kind_zhiyuan_finger_SkillHandS6"
+        }
+      ],
+      "task_remote_control_kind": [
+        {
+          "tag_id": 5814,
+          "label": "VR",
+          "code": "task_remote_control_kind_vr"
+        }
+      ],
+      "task_scene_classification": [
+        {
+          "tag_id": 5783,
+          "label": "家居",
+          "code": "task_scene_classification_家居"
+        }
+      ],
+      "task_stage": [
+        {
+          "tag_id": 5777,
+          "label": "正式采集",
+          "code": "task_stage_prod"
+        }
+      ],
+      "task_visual_range": [
+        {
+          "tag_id": 5949,
+          "label": "视距内",
+          "code": "task_visual_range_inside"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,32 @@
+# 数据与日志
+data/
+datasets/
+logs/
+wandb/
+runs/
+output/
+
+# 模型权重
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+
+# 多媒体与数据文件
+*.mp4
+*.avi
+*.jpg
+*.png
+*.bag
+*.h5
+*.npy
+*.npz
+
+# 缓存与配置
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/

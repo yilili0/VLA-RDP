@@ -1,0 +1,25 @@
+preprocess_cfg={'enabled': True, 'keys': ['wrench'], 'match_substring': True, 'subtract_initial_bias': True, 'bias_frames': 5, 'moving_average_window': 3, 'ewma_alpha': None, 'ewma_warmup_steps': None, 'outlier_clip_value': [10.0, 10.0, 10.0, 3.0, 3.0, 3.0, 10.0, 10.0, 10.0, 3.0, 3.0, 3.0], 'clip_value': [8.0, 8.0, 8.0, 2.5, 2.5, 2.5, 8.0, 8.0, 8.0, 2.5, 2.5, 2.5], 'delta_clip_value': [0.5, 0.5, 0.5, 0.2, 0.2, 0.2, 0.5, 0.5, 0.5, 0.2, 0.2, 0.2]}
+
+episode 21, frames=294
+  dim 2: absmax 17.9060->6.4517 (retention=0.360), std 2.6482->1.1810 (ratio=0.446)
+  dim 1: absmax 10.7880->4.1335 (retention=0.383), std 0.7995->0.6917 (ratio=0.865)
+  dim 7: absmax 9.4190->0.7945 (retention=0.084), std 0.3686->0.2224 (ratio=0.603)
+  dim 8: absmax 6.2000->3.2215 (retention=0.520), std 0.7549->0.6403 (ratio=0.848)
+  dim 0: absmax 4.1390->1.8127 (retention=0.438), std 0.4416->0.3726 (ratio=0.844)
+  dim 6: absmax 1.5880->1.1693 (retention=0.736), std 0.4246->0.3837 (ratio=0.904)
+
+episode 45, frames=306
+  dim 2: absmax 15.9030->4.5701 (retention=0.287), std 2.1104->0.7412 (ratio=0.351)
+  dim 0: absmax 10.0850->8.0000 (retention=0.793), std 1.8500->1.8450 (ratio=0.997)
+  dim 7: absmax 10.0710->1.1778 (retention=0.117), std 0.4712->0.2980 (ratio=0.632)
+  dim 1: absmax 7.2280->2.6657 (retention=0.369), std 0.7443->0.6605 (ratio=0.887)
+  dim 6: absmax 6.5940->6.6464 (retention=1.008), std 1.5851->1.5785 (ratio=0.996)
+  dim 8: absmax 2.3530->1.6735 (retention=0.711), std 0.5250->0.4006 (ratio=0.763)
+
+episode 54, frames=312
+  dim 2: absmax 56.7980->8.0000 (retention=0.141), std 8.0857->1.5340 (ratio=0.190)
+  dim 1: absmax 13.5140->3.2311 (retention=0.239), std 0.9050->0.5343 (ratio=0.590)
+  dim 7: absmax 8.8830->0.9975 (retention=0.112), std 0.3745->0.2349 (ratio=0.627)
+  dim 8: absmax 7.8380->3.0011 (retention=0.383), std 0.7235->0.4782 (ratio=0.661)
+  dim 0: absmax 5.5180->3.1097 (retention=0.564), std 0.6241->0.5822 (ratio=0.933)
+  dim 6: absmax 2.0360->1.8121 (retention=0.890), std 0.4867->0.4431 (ratio=0.910)

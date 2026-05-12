@@ -1,0 +1,9 @@
+type: motor
+producer: eyou
+model: EuPH25-121
+device_type: 2230289
+vendor_id: 1640
+product_id: 2237697
+serial_num: 3604573
+hardware_version: V2.0
+software_version: V141-0264

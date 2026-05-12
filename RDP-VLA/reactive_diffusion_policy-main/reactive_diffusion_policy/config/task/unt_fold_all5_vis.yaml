@@ -1,0 +1,68 @@
+name: unt_fold
+
+shape_meta: &shape_meta
+  action:
+    shape: [16]
+
+  obs:
+    top_head:
+      shape: [3, 800, 1280]
+      type: rgb
+    hand_left:
+      shape: [3, 480, 848]
+      type: rgb
+    hand_right:
+      shape: [3, 480, 848]
+      type: rgb
+    state:
+      shape: [16]
+      type: low_dim
+
+  extended_obs:
+    state:
+      shape: [16]
+      type: low_dim
+    wrench:
+      shape: [12]
+      type: low_dim
+
+wrench_preprocess: &wrench_preprocess
+  enabled: true
+  keys: [wrench]
+  match_substring: true
+  # Fully enable the designed pipeline for visualization only:
+  # bias -> outlier_clip -> smoothing -> delta_clip -> final_clip
+  subtract_initial_bias: true
+  bias_frames: 5
+  moving_average_window: 3
+  ewma_alpha: null
+  ewma_warmup_steps: null
+  outlier_clip_value: [10.0, 10.0, 10.0, 3.0, 3.0, 3.0, 10.0, 10.0, 10.0, 3.0, 3.0, 3.0]
+  clip_value: [8.0, 8.0, 8.0, 2.5, 2.5, 2.5, 8.0, 8.0, 8.0, 2.5, 2.5, 2.5]
+  delta_clip_value: [0.5, 0.5, 0.5, 0.2, 0.2, 0.2, 0.5, 0.5, 0.5, 0.2, 0.2, 0.2]
+
+dataset:
+  _target_: reactive_diffusion_policy.dataset.lerobot_dataset_yl.LeRobotDPDataset
+  dataset_dir: /mnt/data/yili/data/lerobot/unt/Fold
+  shape_meta: *shape_meta
+  wrench_preprocess: *wrench_preprocess
+  horizon: ${horizon}
+  n_obs_steps: ${n_obs_steps}
+  pad_before: 0
+  pad_after: 0
+  val_ratio: 0.0
+
+dataloader:
+  batch_size: 8
+  num_workers: 4
+  pin_memory: true
+  shuffle: true
+
+training:
+  device: cuda
+  num_epochs: 200
+  gradient_clip: 1.0
+  use_amp: true
+
+debug:
+  print_batch_shape: false

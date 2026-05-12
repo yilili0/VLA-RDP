@@ -1,0 +1,16 @@
+{
+    "head_center_fisheye_color": [],
+    "head_left_fisheye_color": [],
+    "head_color": [],
+    "hand_left_color": [
+        243,
+        244
+    ],
+    "hand_right_color": [
+        244
+    ],
+    "head_right_fisheye_color": [],
+    "head_depth": [
+        244
+    ]
+}

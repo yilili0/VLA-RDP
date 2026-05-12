@@ -1,0 +1,31 @@
+name: unt_fold
+
+shape_meta: &shape_meta
+  action:
+    shape: [16]
+  obs:
+    top_head:
+      shape: [3, 800, 1280]
+      type: rgb
+    hand_left:
+      shape: [3, 480, 848]
+      type: rgb
+    hand_right:
+      shape: [3, 480, 848]
+      type: rgb
+    state:
+      shape: [16]
+      type: low_dim
+    wrench:
+      shape: [12]
+      type: low_dim
+
+dataset:
+  _target_: reactive_diffusion_policy.dataset.lerobot_dataset_yl.LeRobotDPDataset
+  dataset_dir: /mnt/data/yili/data/lerobot/unt/Fold
+  shape_meta: *shape_meta
+  horizon: ${horizon}
+  n_obs_steps: ${n_obs_steps}
+  pad_before: 0
+  pad_after: 0
+  val_ratio: 0.0

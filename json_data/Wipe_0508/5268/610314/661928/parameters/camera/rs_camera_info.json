@@ -1,0 +1,19 @@
+{
+    "d405_1": {
+      "SN": "230422272161",
+      "name": "hand_left",
+      "fps": "30",
+      "width": "848",
+      "height": "480",
+      "model": "Realsense-D405"
+    },
+    "d405_2": {
+      "SN": "230322275570",
+      "name": "hand_right",
+      "fps": "30",
+      "width": "848",
+      "height": "480",
+      "model": "Realsense-D405"
+    }
+}
+  

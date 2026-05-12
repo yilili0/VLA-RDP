@@ -1,0 +1,58 @@
+{
+    "cam0": {
+        "SN": "CE6949304",
+        "width": "1920",
+        "height": "1536",
+        "fps": "30",
+        "name": "back_left_fisheye",
+        "model": "HIK-031"
+    },
+    "cam3": {
+        "SN": "CF0920995",
+        "width": "1920",
+        "height": "1536",
+        "fps": "30",
+        "name": "back_right_fisheye",
+        "model": "HIK-031"
+    },
+    "cam4": {
+        "SN": "CD4950103",
+        "width": "1920",
+        "height": "1536",
+        "fps": "30",
+        "name": "head_center_fisheye",
+        "model": "HIK-031"
+    },
+    "cam5": {
+        "SN": "CE8061710",
+        "width": "1920",
+        "height": "1536",
+        "fps": "30",
+        "name": "head_left_fisheye",
+        "model": "HIK-031"
+    },
+    "cam6": {
+        "SN": "CE9982856",
+        "width": "1920",
+        "height": "1536",
+        "fps": "30",
+        "name": "head_right_fisheye",
+        "model": "HIK-031"
+    },
+    "cam7": {
+        "SN": "352222303783",
+        "width": "1280",
+        "height": "720",
+        "fps": "30",
+        "name": "head_depth",
+        "model": "Realsense-D457"
+    },
+    "cam8": {
+        "SN": "352222303783",
+        "width": "1280",
+        "height": "800",
+        "fps": "30",
+        "name": "head_color",
+        "model": "Realsense-D457"
+    }
+}

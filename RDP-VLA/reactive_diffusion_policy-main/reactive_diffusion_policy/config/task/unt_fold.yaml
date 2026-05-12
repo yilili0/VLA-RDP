@@ -1,0 +1,102 @@
+name: unt_fold
+
+# =========================
+# 1. 数据结构定义（最关键）
+# =========================
+shape_meta: &shape_meta
+  action:
+    shape: [16]
+
+  # -------- Diffusion 输入 --------
+  obs:
+    top_head:
+      shape: [3, 800, 1280]
+      type: rgb
+    hand_left:
+      shape: [3, 480, 848]
+      type: rgb
+    hand_right:
+      shape: [3, 480, 848]
+      type: rgb
+    state:
+      shape: [16]
+      type: low_dim
+
+  # -------- RDP 高频输入（VAE）--------
+  extended_obs:
+    state:
+      shape: [16]
+      type: low_dim
+
+    # ⭐ 重点：你自己的12维双臂力觉
+    wrench:
+      shape: [12]
+      type: low_dim
+
+wrench_preprocess: &wrench_preprocess
+  enabled: true
+  keys: [wrench]
+  match_substring: true
+  # 处理顺序: bias -> outlier_clip -> smoothing -> delta_clip -> final_clip
+  # 先用一个保守的因果平滑，不改维度。
+  subtract_initial_bias: false
+  bias_frames: 5
+  moving_average_window: 3
+  ewma_alpha: null
+  ewma_warmup_steps: null
+  outlier_clip_value: null
+  # 最终物理边界，建议在充分标定后再打开。
+  clip_value: null
+  # 每步最大变化率，适合抑制单帧毛刺造成的跳变。
+  delta_clip_value: null
+
+
+# =========================
+# 2. 数据集配置
+# =========================
+dataset:
+  _target_: reactive_diffusion_policy.dataset.lerobot_dataset_yl.LeRobotDPDataset
+  dataset_dir: /mnt/nas/yili/data/lerobot/unt/Pull
+
+  shape_meta: *shape_meta
+  wrench_preprocess: *wrench_preprocess
+
+  # ⭐ 时序参数（很关键）
+  horizon: ${horizon}          # 通常=16
+  n_obs_steps: ${n_obs_steps}  # 通常=2 or 4
+
+  pad_before: 0
+  pad_after: 0
+
+  val_ratio: 0.0
+
+
+# =========================
+# 3. DataLoader（建议加上）
+# =========================
+dataloader:
+  batch_size: 8
+  num_workers: 4
+  pin_memory: true
+  shuffle: true
+
+
+# =========================
+# 4. 训练相关（防炸配置）
+# =========================
+training:
+  device: cuda
+  num_epochs: 200
+
+  # ⭐ 防止刚开始loss爆炸
+  gradient_clip: 1.0
+
+  # ⭐ 如果你显存紧张
+  use_amp: true
+
+
+# =========================
+# 5. Debug（强烈建议开启）
+# =========================
+debug:
+  print_batch_shape: false

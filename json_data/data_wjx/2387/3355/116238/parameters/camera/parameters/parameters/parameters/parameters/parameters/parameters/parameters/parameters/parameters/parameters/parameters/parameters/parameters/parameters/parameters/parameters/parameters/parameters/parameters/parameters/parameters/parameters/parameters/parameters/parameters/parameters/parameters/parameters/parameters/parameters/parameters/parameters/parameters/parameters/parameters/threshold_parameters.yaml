@@ -1,0 +1,44 @@
+left_arm:
+  joint1:
+    min_pos: -180
+    max_pos: 180
+  joint2:
+    min_pos: -120
+    max_pos: 120
+  joint3:
+    min_pos: -180
+    max_pos: 180
+  joint4:
+    min_pos: -105
+    max_pos: 85
+  joint5:
+    min_pos: -180
+    max_pos: 180
+  joint6:
+    min_pos: -100
+    max_pos: 100
+  joint7:
+    min_pos: -180
+    max_pos: 180
+right_arm:
+  joint1:
+    min_pos: -180
+    max_pos: 180
+  joint2:
+    min_pos: -120
+    max_pos: 120
+  joint3:
+    min_pos: -180
+    max_pos: 180
+  joint4:
+    min_pos: -85
+    max_pos: 105
+  joint5:
+    min_pos: -180
+    max_pos: 180
+  joint6:
+    min_pos: -100
+    max_pos: 100
+  joint7:
+    min_pos: -180
+    max_pos: 180
